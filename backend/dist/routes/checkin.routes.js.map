@@ -1,0 +1,1 @@
+{"version":3,"file":"checkin.routes.js","sourceRoot":"","sources":["../../src/routes/checkin.routes.ts"],"names":[],"mappings":";;AAAA,qCAAiC;AACjC,4FAAgF;AAChF,0EAAsF;AAEtF,MAAM,aAAa,GAAG,IAAA,gBAAM,GAAE,CAAC;AAE/B,aAAa,CAAC,IAAI,CAAC,GAAG,EAAE,gDAAkB,EAAE,kCAAa,CAAC,CAAC;AAC3D,aAAa,CAAC,GAAG,CAAC,WAAW,EAAE,gDAAkB,EAAE,uCAAkB,CAAC,CAAC;AAEvE,kBAAe,aAAa,CAAC"}
